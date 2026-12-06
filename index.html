@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>WebIntentOS</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;800&family=JetBrains+Mono:wght@400;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="brand">WebIntent<span>OS</span></div>
+  <div class="tools"><label for="role">Signed in as</label>
+    <select id="role"><option value="admin">Admin</option><option value="analyst" selected>Analyst</option><option value="viewer">Viewer</option></select>
+  </div>
+</header>
+
+<h1>Say what you need. The app does the clicking.</h1>
+<p class="sub">Type a goal. WebIntentOS reads it, checks your permissions, builds the shortest workflow, and changes the real app state on the right.</p>
+
+<div class="cmd"><input id="q" placeholder="e.g. Compare Aurora, Nimbus and Vertex" autocomplete="off" aria-label="Your goal"><button class="go" id="go">Run</button></div>
+<div class="chips" id="ex"></div>
+
+<div class="grid">
+  <div>
+    <div class="card"><h2>Understood intent</h2><div class="intent mono" id="intent">Waiting for a goal…</div></div>
+    <div class="card"><h2>Workflow</h2><div id="steps" class="empty">No workflow yet.</div><div id="msg"></div><div class="stat" id="gain"></div></div>
+    <div class="card"><h2>Action trail</h2><div class="log mono" id="log"><span class="empty">Nothing recorded yet.</span></div></div>
+  </div>
+  <div class="card">
+    <div class="tabs" id="tabs"></div>
+    <div id="view"></div>
+  </div>
+</div>
+<section class="card"><h2>Project checklist</h2><p class="sub" style="margin-bottom:14px">Each item turns green the first time the app really does it. Run all the example prompts above to complete both lists.</p><div class="caps" id="caps"></div></section>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
